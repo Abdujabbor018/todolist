@@ -1,0 +1,132 @@
+body {
+    background: #f5f5f7;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.wrapper {
+    width: 600px;
+}
+
+.title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Top bar */
+
+.top-bar {
+    display: flex;
+    gap: 10px;
+}
+
+.top-bar input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #b7aaff;
+    border-radius: 8px;
+    outline: none;
+}
+
+.search-btn,
+.send-btn,
+.mode-btn {
+    padding: 10px 15px;
+    border: none;
+    background: #8f7cff;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.search-btn {
+    width: 45px;
+}
+
+/* Todo item */
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #c4b7ff;
+}
+
+.todo-item p {
+    flex: 1;
+    font-size: 18px;
+    margin: 0;
+}
+
+.todo-item .icons button {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #666;
+}
+
+/* Checkbox style */
+
+.check {
+    display: flex;
+    align-items: center;
+}
+
+.check input {
+    display: none;
+}
+
+.check span {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #b7aaff;
+    border-radius: 3px;
+    display: block;
+    cursor: pointer;
+    position: relative;
+}
+
+.check input:checked + span {
+    background: #8f7cff;
+    border-color: #8f7cff;
+}
+
+.check input:checked + span::after {
+    content: "✔️";
+    position: absolute;
+    color: white;
+    font-size: 14px;
+    left: 3px;
+    top: -1px;
+}
+
+/* Completed */
+
+.todo-item.checked p {
+    color: #777;
+    text-decoration: line-through;
+}
+
+
+
+.strike{
+    color: gray;
+    text-decoration: line-through;
+}
+
+.dark{
+  background-color: rgb(50, 50, 50);
+  color: white;
+}
+body.dark .title {
+    color: white;
+}
